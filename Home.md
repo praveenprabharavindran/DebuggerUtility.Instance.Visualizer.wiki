@@ -1,0 +1,4 @@
+Welcome to the DebuggerUtility.Instance.Visualizer wiki!
+
+ This was a utility created years ago to capture the state of an object into an xml and store it away. The aim was to share WCF request/response objects in human readable form and aid in trouble shooting/recreating various error scenarios that typically tend to happen only on certain workstations. I found it immensely useful in troubleshooting several critical issues.
+ As we progress in time .net WebApis poses some of these chanlleges, I think being able to capture object states at various points as JSON would be good addition to the utility.
