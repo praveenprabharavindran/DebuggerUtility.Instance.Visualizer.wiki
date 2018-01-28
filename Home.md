@@ -7,3 +7,4 @@ Welcome to the DebuggerUtility.Instance.Visualizer wiki!
 
  Several times the WebApi responses are lists of objects that are completely serializable to JSON. The JSON Visualizer supportes Lists<T> and Dictionary<K,T> out of the box without having to attribute the Types.
  Another Interesting aspect with JSON serialization is that unlike Xml serialization the objects need not be attributed 'Serializable', which provides a seemless integration with the Visualizer.
+ Another stuff that might be helpful is to have a csv visualizer that could convert List<T> into a csv format, where the properties of T becomes the csv header and the corresponding values becomes the rows.
