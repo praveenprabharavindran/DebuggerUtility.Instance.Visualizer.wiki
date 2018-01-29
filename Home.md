@@ -5,7 +5,7 @@ Welcome to the DebuggerUtility.Instance.Visualizer wiki!
 
  The original article was published in Code project and is available at the following url: https://www.codeproject.com/Articles/584061/Capture-object-state-with-visualizers. 
 
- Several times the WebApi responses are lists of objects that are serializable to JSON. The JSON Visualizer supportes Lists<T> and Dictionary<K,T> out of the box without having to attribute the Types.
+ Several times the WebApi responses are lists of objects that are serializable to JSON. The JSON Visualizer supportes Lists<T> and Dictionary<K,T> out of the box without having to attribute the Types. It also supports DataTable to JSON conversion.
  Another interesting aspect about JSON serialization is that unlike Xml serialization the objects need not be attributed 'Serializable', which leads to a seamless integration with the Visualizer.
 
  It might also be useful to consider developing a csv visualizer capable of converting a List<T> into csv, where the properties of T becomes the csv header and the corresponding values becomes the rows.
